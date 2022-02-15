@@ -1,1 +1,1 @@
-Welcome to the solo-capstone-project wiki!
+Welcome to the QueWhat wiki, a clone of [Quora](quora.com)!
