@@ -54,7 +54,5 @@ DB diagram link: [here](https://dbdiagram.io/d/620af09985022f4ee5932ee1)
 | ------------------ | --------- | --------------------- |
 | id                 | integer   | not null, primary key |
 | name               | string    | not null              |
-| userId             | integer   | not null              |
-* userId references `Users` Table 
 
 
