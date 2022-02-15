@@ -31,10 +31,8 @@ As a current, logged in user...
 * D: I can undo an upvote/downvote if I misclicked or changed my mind. 
 
 ## Categories (Bonus Feature) 
-* C: 
-* R: 
-* U: 
-* D: 
+As a current, logged in user...
+* I can add questions I have written to a category so that they may be organized and may be searchable. 
 
 ## Search (Bonus Feature)
 As a current, logged in user...
