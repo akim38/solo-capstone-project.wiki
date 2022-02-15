@@ -1,4 +1,4 @@
-![Untitled](https://user-images.githubusercontent.com/89177551/154111473-db9a1574-597b-46c2-9223-22e0bde0f180.png)
+![Untitled (1)](https://user-images.githubusercontent.com/89177551/154123013-a4e589f9-f8a1-4da5-a57b-672518f98301.png)
 
 DB diagram link: [here](https://dbdiagram.io/d/620af09985022f4ee5932ee1)
 
