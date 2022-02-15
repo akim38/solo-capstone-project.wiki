@@ -41,7 +41,6 @@
 
 ## 8. Bonus Features
 * Categories 
-    * Logged in users can create a category that a question can be associated with. 
     * Logged in users can add their questions to a category. 
     * Logged in users can delete their question from a category. 
 
