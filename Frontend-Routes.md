@@ -13,7 +13,7 @@ This page displays a log in form along with a button for signing up if user does
 GET /login
 ```
 
-## `/question/:id
+## `/question/:id`
 
 This page displays the question along with context and answers that users may have posted to the question. 
 
